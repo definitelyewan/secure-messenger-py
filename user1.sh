@@ -1,0 +1,1 @@
+python3 secure_messager.py -k user1/con -c user1/contacts -cs user1/priv -ps user1/pub -l 8003 -s 8001 -d localhost
