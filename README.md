@@ -1,4 +1,4 @@
-# Secure Messager
+# Secure Messeger
 Secure Messenger is a hybrid encryption messenger created as a proof of concept to refresh my knowledge of cryptography and Python.
 
 ## How it works
@@ -10,7 +10,7 @@ python3 venv venv
 source venv/bin/activate
 pip install -r requirments.txt
 ```
-You can either run the program directly using ``` python3 secure_messager.py``` or by using the provided shell scripts ```sh user1.sh``` and ```sh user2.sh``` and the provided example keys
+You can either run the program directly using ``` python3 secure_messeger.py``` or by using the provided shell scripts ```sh user1.sh``` and ```sh user2.sh``` and the provided example keys
 
 ## Retrospective
 If I were to create this program again, I would use a different AES mode instead of CBC. While AES-CBC is secure, AES-GCM would be a more secure method, as additional data is required along with the IV that AES-CBC uses. Additionally, I would make a fake cert authority so the client can confirm the server's identity before communication, and vice versa, instead of the server blindly trusting the client's RSA public key.
